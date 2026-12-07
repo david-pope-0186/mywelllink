@@ -1,0 +1,67 @@
+# Main settings. Secrets (API keys) go in .env, never here.
+
+[storage]
+# "excel" for iteration 1; "aws" after the Phase 6 migration.
+backend = "excel"
+content_workbook = "data/content.xlsx"
+activity_workbook = "data/activity.xlsx"
+raw_dir = "data/raw"
+backup_dir = "data/backups"
+notify_queue = "data/notify_queue"     # alerts waiting for the web app (see app/services/notifier.py)
+reports_dir = "reports/daily"          # one run report per day
+logs_dir = "data/logs"
+# Activity rows move to activity_YYYY_MM.xlsx each month.
+activity_rollover = "monthly"
+
+[llm]
+provider = "anthropic"          # later: "bedrock"
+# Model used to write synopses, tags and "What to do" lines (one call per item).
+# Change to "claude-sonnet-5-5" or "claude-haiku-5-5" to cut cost.
+model_enrich = "claude-opus-5-5"
+effort_enrich = "low"           # routine items
+effort_policy = "medium"        # regulations, alerts: better "What to do" lines
+model_research = "claude-opus-5-5"
+model_discover = "claude-opus-5-5"   # daily web-search sweep (ingest/discover.py)
+enrich_workers = 4
+research_daily_limit_per_user = 10
+research_monthly_cap_usd = 50.0      # research assistant stops (and emails the admin) at this spend
+research_searches_per_question = 5   # web searches Claude may run per question
+monthly_cost_cap_usd = 200.0
+
+[llm.prices_per_million]        # USD, input / output; used for the cost log
+"claude-opus-5-5" = [4.00, 20.00]
+"claude-sonnet-5-5" = [2.00, 10.00]
+"claude-haiku-5-5" = [0.10, 0.50]
+
+[ingest]
+user_agent = "LeaderLinkHubBot/0.1 (+contact via site)"
+per_domain_delay_seconds = 3
+backfill_months = 18
+
+[auth]
+# Password hashes and sign-in tokens live here, never in the Excel workbooks
+# (Amazon Cognito replaces this in Phase 6).
+db = "data/auth.sqlite"
+allow_signup = false            # invitation only: administrators create accounts (Admin console > Members)
+allowed_email_domains = []      # e.g. ["valleyhealth.org"]; empty = any domain
+attempts_per_ip = 20            # sign-in/sign-up attempts per IP address per 10 minutes
+min_password_length = 10
+max_failed_logins = 5           # then the account is locked for lockout_minutes
+lockout_minutes = 15
+session_days = 30               # stay signed in this long at most
+idle_days = 7                   # signed out after this long without a visit
+visit_gap_minutes = 30          # a new visit (Sessions row) starts after this long idle
+first_visit_new_days = 14       # on a first visit, items from this many days count as new
+
+[email]
+# Iteration 1 writes every email to outbox/emails/ as an .eml file for review; real
+# sending (Amazon SES) arrives in Phase 6.
+backend = "outbox"
+app_url = "http://127.0.0.1:8000"     # links in emails point here
+from_name = "MyWellLink"
+digest_items = 5
+alert_lookback_hours = 24             # first alert email covers at most this much
+
+[privacy]
+activity_retention_months = 24
+require_tracking_consent = true

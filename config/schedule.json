@@ -1,0 +1,29 @@
+{
+  "timezone": "America/New_York",
+  "daily_steps": [
+    {"name": "daily_collect",  "start": "01:00"},
+    {"name": "daily_discover", "start": "02:30"},
+    {"name": "daily_enrich",   "start": "03:30"},
+    {"name": "daily_publish",  "start": "04:30"},
+    {"name": "daily_report",   "start": "05:00"}
+  ],
+  "priority_check": {
+    "enabled": false,
+    "every_hours": 2,
+    "window": ["06:00", "20:00"],
+    "source_ids": []
+  },
+  "weekly_sources_weekday": "Monday",
+  "discovery": {
+    "max_searches_per_day": 5,
+    "searches_per_query": 4,
+    "lookback_hours": 72,
+    "max_cost_usd": 3.0
+  },
+  "budget": {
+    "max_llm_cost_usd_per_day": 10.0
+  },
+  "retries": {"max_attempts": 3, "backoff_seconds": [30, 120, 600]},
+  "flag_source_after_failed_days": 3,
+  "flag_source_stale_after_days": 30
+}

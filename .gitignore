@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+node_modules/
+ui/dist/
+# Live data stays out of version control; the builder recreates empty workbooks.
+data/*.xlsx
+data/auth.sqlite*
+data/raw/
+data/manual/inbox/
+data/manual/done/
+data/backups/
+~$*.xlsx
+outbox/
+data/logs/
+data/notify_queue/
+data/email_state.json
+data/research/
+data/benchmarks/
+demo/
+data/.daily_run.lock
+
+# local tool settings and lock files
+.claude/settings.local.json
+*.lock
+data/.*.lock

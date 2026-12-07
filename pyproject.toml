@@ -1,0 +1,12 @@
+[project]
+name = "leaderlink-hub"
+version = "0.1.0"
+description = "Healthcare leader intelligence hub (iteration 1: Excel storage)"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["backend", ".", "backend/tests"]
+testpaths = ["backend/tests"]
+# Browser tests (real Edge, built UI) run on request: pytest -m e2e
+markers = ["e2e: end-to-end browser tests (pytest -m e2e)"]
+addopts = "-m 'not e2e'"

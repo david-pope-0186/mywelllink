@@ -1,0 +1,172 @@
+name,homepage_url,feed_urls,api_endpoint,api_date_path,publisher_type,authority_score,access,topics_hint,frequency,method_hint,notes
+Federal Register - CMS documents,https://www.federalregister.gov/agencies/centers-for-medicare-medicaid-services,,https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions[agencies][]=centers-for-medicare-medicaid-services,results.0.publication_date,gov,5,free,T01;T03;T10,daily,auto,Proposed and final CMS rules with comment deadlines
+Federal Register - HHS documents,https://www.federalregister.gov/agencies/health-and-human-services-department,,https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions[agencies][]=health-and-human-services-department,results.0.publication_date,gov,5,free,T01;T02,daily,auto,All HHS rules and notices
+Federal Register - HHS OIG documents,https://www.federalregister.gov/agencies/inspector-general-office-health-and-human-services-department,,https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions[agencies][]=inspector-general-office-health-and-human-services-department,results.0.publication_date,gov,5,free,T02,daily,auto,OIG rules and notices
+Federal Register - FDA documents,https://www.federalregister.gov/agencies/food-and-drug-administration,,https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions[agencies][]=food-and-drug-administration,results.0.publication_date,gov,5,free,T06;T09,daily,auto,FDA rules guidance and notices
+Federal Register - HRSA documents,https://www.federalregister.gov/agencies/health-resources-and-services-administration,,https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions[agencies][]=health-resources-and-services-administration,results.0.publication_date,gov,5,free,T01;T07,daily,auto,340B and workforce notices
+Federal Register - FTC documents,https://www.federalregister.gov/agencies/federal-trade-commission,,https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions[agencies][]=federal-trade-commission,results.0.publication_date,gov,5,free,T02;T08;T12,daily,auto,Competition and health-data privacy rules
+Federal Register - Labor Department documents,https://www.federalregister.gov/agencies/labor-department,,https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions[agencies][]=labor-department,results.0.publication_date,gov,5,free,T07,daily,auto,Labour rules affecting hospital workforce
+Regulations.gov - CMS dockets,https://www.regulations.gov/agency/CMS,,https://api.regulations.gov/v4/documents?filter[agencyId]=CMS&sort=-postedDate&page[size]=5&api_key={REGULATIONS_GOV_API_KEY},data.0.attributes.postedDate,gov,5,free,T01;T10,daily,auto,Comment periods and dockets; free API key from api.data.gov
+Regulations.gov - HHS dockets,https://www.regulations.gov/agency/HHS,,https://api.regulations.gov/v4/documents?filter[agencyId]=HHS&sort=-postedDate&page[size]=5&api_key={REGULATIONS_GOV_API_KEY},data.0.attributes.postedDate,gov,5,free,T01;T02,daily,auto,Comment periods and dockets
+Congress.gov - bills,https://www.congress.gov,,https://api.congress.gov/v3/bill?format=json&limit=5&sort=updateDate+desc&api_key={CONGRESS_GOV_API_KEY},bills.0.updateDate,gov,5,free,T01,daily,auto,Federal legislation; filter to health bills during collection
+CMS Newsroom,https://www.cms.gov/newsroom,https://www.cms.gov/newsroom/rss-feeds;https://www.cms.gov/about-cms/web-policies-important-links/rss-feeds,,,gov,5,free,T01;T03;T10,daily,auto,Press releases and fact sheets
+CMS MLN Connects,https://www.cms.gov/training-education/medicare-learning-network/newsletter,,,,gov,5,free,T01;T03,weekly,auto,Weekly provider newsletter
+CMS Innovation Center,https://www.cms.gov/priorities/innovation,,,,gov,5,free,T10,weekly,auto,New payment models and model changes
+CMS Provider Data Catalog,https://data.cms.gov/provider-data/,,https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items?show-reference-ids=false,0.modified,gov,5,free,T04;T03,weekly,auto,Care Compare quality and star ratings data
+CMS Data (data.cms.gov),https://data.cms.gov,,https://data.cms.gov/data.json,dataset.0.modified,gov,5,free,T03;T10,weekly,auto,Cost reports price transparency and claims datasets
+HHS Press Room,https://www.hhs.gov/press-room/index.html,https://www.hhs.gov/rss/news.xml,,,gov,5,free,T01;T11,daily,auto,Department announcements
+HHS Office for Civil Rights (HIPAA),https://www.hhs.gov/ocr/index.html,,,,gov,5,free,T02;T05;T12,weekly,auto,HIPAA enforcement guidance and tracking-technology rules
+HHS OCR Breach Portal,https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf,,,,gov,5,free,T05;T02,weekly,auto,Breaches affecting 500+ people; page collector or CSV export
+HHS Office of Inspector General,https://oig.hhs.gov,https://oig.hhs.gov/rss/oig-news.xml;https://oig.hhs.gov/feeds/,,,gov,5,free,T02,daily,auto,Audits enforcement advisory opinions and work plan
+HHS 405(d) Program,https://405d.hhs.gov,,,,gov,5,free,T05,weekly,auto,Health industry cybersecurity practices
+ASPR TRACIE,https://asprtracie.hhs.gov,,,,gov,5,free,T11;T09,weekly,auto,Emergency preparedness resources
+ASPR News,https://www.aspr.gov/news-updates/newsroom,,,,gov,5,free,T11,weekly,auto,Preparedness and response news
+CISA Cybersecurity Advisories,https://www.cisa.gov/news-events/cybersecurity-advisories,https://www.cisa.gov/cybersecurity-advisories/all.xml,,,gov,5,free,T05,daily,auto,Cyber alerts and advisories
+CISA ICS Medical Advisories,https://www.cisa.gov/news-events/cybersecurity-advisories,https://www.cisa.gov/cybersecurity-advisories/ics-medical-advisories.xml,,,gov,5,free,T05,daily,auto,Medical device vulnerabilities
+CISA Known Exploited Vulnerabilities,https://www.cisa.gov/known-exploited-vulnerabilities-catalog,,https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json,dateReleased,gov,5,free,T05,daily,auto,KEV catalogue; match against common healthcare vendors
+FDA Drug Recalls (openFDA),https://open.fda.gov,,https://api.fda.gov/drug/enforcement.json?sort=report_date:desc&limit=5,results.0.report_date,gov,5,free,T09,daily,auto,Drug recall enforcement reports
+FDA Device Recalls (openFDA),https://open.fda.gov,,https://api.fda.gov/device/recall.json?sort=event_date_posted:desc&limit=5,results.0.event_date_posted,gov,5,free,T09;T05,daily,auto,Medical device recalls
+FDA Drug Shortages,https://www.accessdata.fda.gov/scripts/drugshortages/default.cfm,,https://api.fda.gov/drug/shortages.json?limit=5,results.0.update_date,gov,5,free,T09,daily,auto,Current drug shortages
+FDA Press Announcements,https://www.fda.gov/news-events/fda-newsroom/press-announcements,https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml,,,gov,5,free,T06;T09,daily,auto,FDA news
+FDA AI-Enabled Medical Devices List,https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices,,,,gov,5,free,T06,monthly,auto,Authorized AI devices list
+FDA MedWatch Safety Alerts,https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program,https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/medwatch/rss.xml,,,gov,5,free,T04;T09,daily,auto,Safety alerts for drugs and devices
+CDC Health Alert Network,https://www.cdc.gov/han/,https://tools.cdc.gov/api/v2/resources/media/413690.rss,,,gov,5,free,T11,daily,auto,Urgent public-health alerts
+CDC MMWR,https://www.cdc.gov/mmwr/,https://tools.cdc.gov/api/v2/resources/media/342778.rss,,,gov,5,free,T11,weekly,auto,Morbidity and Mortality Weekly Report
+CDC Newsroom,https://www.cdc.gov/media/,https://tools.cdc.gov/api/v2/resources/media/132608.rss,,,gov,5,free,T11,daily,auto,CDC press releases
+AHRQ News,https://www.ahrq.gov/news/index.html,,,,gov,5,free,T04,weekly,auto,Quality and safety research
+AHRQ PSNet,https://psnet.ahrq.gov,,,,gov,5,free,T04,weekly,auto,Patient safety network
+ASTP/ONC (HealthIT.gov),https://www.healthit.gov,https://www.healthit.gov/buzz-blog/feed,,,gov,5,free,T05;T06,weekly,auto,Interoperability information blocking TEFCA
+HRSA News,https://www.hrsa.gov/about/news,,,,gov,5,free,T01;T07,weekly,auto,Workforce rural health and 340B
+HRSA 340B Program,https://www.hrsa.gov/opa,,,,gov,5,free,T01,weekly,auto,340B program updates
+SAMHSA News,https://www.samhsa.gov/newsroom,,,,gov,5,free,T11,weekly,auto,Behavioural health policy
+MedPAC,https://www.medpac.gov,https://www.medpac.gov/feed/,,,gov,5,free,T01;T03,weekly,auto,Medicare payment advice and reports
+MACPAC,https://www.macpac.gov,https://www.macpac.gov/feed/,,,gov,5,free,T01,weekly,auto,Medicaid payment advice
+Congressional Budget Office,https://www.cbo.gov,https://www.cbo.gov/publications/all/rss.xml,,,gov,5,free,T01;T03,weekly,auto,Cost estimates of health legislation
+Government Accountability Office,https://www.gao.gov,https://www.gao.gov/rss/reports.xml,,,gov,5,free,T01;T02,weekly,auto,Audits of health programs
+Congressional Research Service,https://crsreports.congress.gov,,,,gov,5,free,T01,weekly,auto,Policy primers
+Bureau of Labor Statistics - healthcare employment,https://www.bls.gov/iag/tgs/iag62.htm,,https://api.bls.gov/publicAPI/v2/timeseries/data/CES6562200001,Results.series.0.data.0.periodName,gov,5,free,T07,monthly,auto,Hospital employment series
+Grants.gov,https://www.grants.gov,https://www.grants.gov/rss/GG_NewOppByAgency.xml,,,gov,5,free,T08;T03,daily,auto,New funding opportunities
+FTC Press Releases,https://www.ftc.gov/news-events/news/press-releases,https://www.ftc.gov/feeds/press-release.xml,,,gov,5,free,T08;T02;T12,daily,auto,Merger challenges and health privacy enforcement
+DOJ Health Care Fraud News,https://www.justice.gov/news,https://www.justice.gov/news/rss?type=press_release&m=1,,,gov,5,free,T02,daily,auto,False Claims Act settlements
+OSHA News,https://www.osha.gov/news/newsreleases,https://www.osha.gov/news/newsreleases.xml,,,gov,5,free,T07,weekly,auto,Workplace safety including violence prevention
+FEMA Disaster Declarations,https://www.fema.gov/disaster/declarations,,https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$orderby=declarationDate%20desc&$top=5,DisasterDeclarationsSummaries.0.declarationDate,gov,5,free,T11;T09,daily,auto,Disaster declarations that trigger waivers
+NIST Cybersecurity News,https://www.nist.gov/cybersecurity,https://www.nist.gov/news-events/cybersecurity/rss.xml,,,gov,5,free,T05;T06,weekly,auto,Frameworks including CSF and AI RMF
+ODPHP National Health Observances,https://health.gov/news/category/national-health-observances,,,,gov,5,free,T12,monthly,auto,Awareness months for marketing calendar
+The Joint Commission News,https://www.jointcommission.org/resources/news-and-multimedia/news/,,,,accreditor,5,free,T04;T02,weekly,auto,Standards sentinel event alerts and R3 reports
+DNV Healthcare,https://www.dnv.us/supplychain/healthcare/,,,,accreditor,4,free,T04,monthly,auto,Hospital accreditation updates
+NCQA News,https://www.ncqa.org/about-ncqa/news/,,,,accreditor,5,free,T04;T10,weekly,auto,Quality measurement and HEDIS
+URAC News,https://www.urac.org/news/,,,,accreditor,4,free,T04,monthly,auto,Accreditation updates
+The Leapfrog Group,https://www.leapfroggroup.org,,,,accreditor,4,free,T04,weekly,auto,Hospital safety grades
+Partnership for Quality Measurement,https://p4qm.org,,,,accreditor,4,free,T04,monthly,auto,Measure endorsement (formerly NQF)
+Institute for Safe Medication Practices,https://www.ismp.org,,,,accreditor,4,free,T04,weekly,auto,Medication safety alerts
+ECRI,https://www.ecri.org/news,,,,research,4,free,T04;T09,monthly,auto,Top health technology hazards and safety concerns
+Institute for Healthcare Improvement,https://www.ihi.org,,,,research,4,free,T04;T13,weekly,auto,Improvement methods and leadership
+AHA News,https://www.aha.org/news,https://www.aha.org/rss.xml,,,association,4,free,T01;T03;T08,daily,auto,American Hospital Association daily news
+AHA Center for Health Innovation,https://www.aha.org/center,,,,association,4,free,T06;T08,weekly,auto,Strategy and innovation resources
+America's Essential Hospitals,https://essentialhospitals.org,https://essentialhospitals.org/feed/,,,association,4,free,T01;T03,weekly,auto,Safety-net hospital policy
+Federation of American Hospitals,https://www.fah.org,,,,association,4,free,T01,weekly,auto,Investor-owned hospital policy
+National Rural Health Association,https://www.ruralhealth.us,,,,association,4,free,T08;T01,weekly,auto,Rural hospital policy
+Rural Health Information Hub,https://www.ruralhealthinfo.org,https://www.ruralhealthinfo.org/rss/news.xml,,,research,4,free,T08;T01,daily,auto,Rural health news and funding
+HFMA,https://www.hfma.org,,,,association,4,registration,T03,weekly,auto,Healthcare finance articles; some member-only
+ACHE,https://www.ache.org,,,,association,4,registration,T13;T08,weekly,auto,Healthcare executive development
+AHIMA,https://www.ahima.org,,,,association,4,free,T03;T05,weekly,auto,Coding and health information
+CHIME,https://chimecentral.org,,,,association,4,free,T05;T06,weekly,auto,Healthcare CIO community
+HIMSS News,https://www.himss.org/news,,,,association,4,free,T05;T06,weekly,auto,Health IT news and events
+MGMA Stat,https://www.mgma.com/data/mgma-stat-overview,,,,association,4,registration,T03;T07,weekly,auto,Medical group operations polls
+AAMC News,https://www.aamc.org/news,,,,association,4,free,T07;T01,weekly,auto,Academic medicine and workforce
+AONL,https://www.aonl.org,,,,association,4,free,T07;T13,weekly,auto,Nurse leadership
+NACHC,https://www.nachc.org,https://www.nachc.org/feed/,,,association,4,free,T01;T08,weekly,auto,Community health centres
+AHCA/NCAL,https://www.ahcancal.org/News-and-Communications/Pages/default.aspx,,,,association,4,free,T01;T07,weekly,auto,Long-term and post-acute care
+National Alliance for Care at Home,https://allianceforcareathome.org,,,,association,4,free,T01,weekly,auto,Home health and hospice policy
+Ambulatory Surgery Center Association,https://www.ascassociation.org,,,,association,4,free,T01;T09,weekly,auto,ASC policy
+AMGA,https://www.amga.org,,,,association,4,free,T10;T03,weekly,auto,Medical groups and value-based care
+NAACOS,https://www.naacos.com,,,,association,4,free,T10,weekly,auto,ACO policy
+AHIP News,https://www.ahip.org/news,,,,association,3,free,T10,weekly,auto,Health plan perspective
+AHRMM (supply chain),https://www.ahrmm.org,,,,association,4,free,T09,weekly,auto,Supply chain management
+ASHP Drug Shortages,https://www.ashp.org/drug-shortages/current-shortages,,,,association,5,free,T09,daily,auto,Pharmacist-maintained shortage list
+Health-ISAC,https://health-isac.org,https://health-isac.org/feed/,,,association,4,free,T05,weekly,auto,Health sector threat sharing (public reports)
+SHSMD (AHA marketing society),https://www.shsmd.org,,,,association,4,registration,T12,weekly,auto,Healthcare marketing and strategy
+California Hospital Association,https://calhospital.org,,,,association,4,free,T01;T08,weekly,auto,State example; add states in pilot
+Texas Hospital Association,https://www.tha.org,,,,association,4,free,T01;T08,weekly,auto,State example
+Florida Hospital Association,https://www.fha.org,,,,association,4,free,T01;T08,weekly,auto,State example
+Healthcare Association of New York State,https://www.hanys.org,,,,association,4,free,T01;T08,weekly,auto,State example
+Illinois Health and Hospital Association,https://www.team-iha.org,,,,association,4,free,T01;T08,weekly,auto,State example
+KFF,https://www.kff.org,https://www.kff.org/feed/,,,research,4,free,T01;T10;T03,daily,auto,Health policy analysis and polling
+KFF Health News,https://kffhealthnews.org,https://kffhealthnews.org/feed/,,,research,4,free,T01;T03;T07,daily,auto,Free newsroom; republishing allowed under their terms (check)
+Peterson-KFF Health System Tracker,https://www.healthsystemtracker.org,https://www.healthsystemtracker.org/feed/,,,research,4,free,T03;T10,weekly,auto,Costs and spending trends
+Commonwealth Fund,https://www.commonwealthfund.org,,,,research,4,free,T01;T04,weekly,auto,Health system performance research
+Health Affairs Forefront,https://www.healthaffairs.org/forefront,,,,research,4,free,T01;T03,daily,auto,Policy blog (journal articles are paywalled)
+RAND Health Care,https://www.rand.org/health-care.html,,,,research,4,free,T03;T01,weekly,auto,Prices and policy research
+Urban Institute Health Policy,https://www.urban.org/research-area/health-and-health-policy,,,,research,4,free,T01,weekly,auto,Coverage and Medicaid research
+Brookings Center on Health Policy,https://www.brookings.edu/centers/center-on-health-policy/,,,,research,4,free,T01;T03,weekly,auto,Successor to the USC-Brookings Schaeffer Initiative
+Bipartisan Policy Center Health,https://bipartisanpolicy.org/topics/health/,,,,research,4,free,T01,weekly,auto,Bipartisan health proposals
+Milbank Memorial Fund,https://www.milbank.org,https://www.milbank.org/feed/,,,research,4,free,T01;T11,weekly,auto,State health policy
+Robert Wood Johnson Foundation,https://www.rwjf.org,,,,research,4,free,T11;T01,weekly,auto,Health equity research
+Health Care Cost Institute,https://healthcostinstitute.org,,,,research,4,free,T03,monthly,auto,Commercial price data
+AcademyHealth,https://academyhealth.org,,,,research,4,free,T01;T04,weekly,auto,Health services research
+CIDRAP,https://www.cidrap.umn.edu,https://www.cidrap.umn.edu/news/rss.xml,,,research,4,free,T11,daily,auto,Infectious disease news
+WHO Disease Outbreak News,https://www.who.int/emergencies/disease-outbreak-news,,,,gov,5,free,T11,weekly,auto,International outbreak notices
+Kaufman Hall National Hospital Flash Report,https://www.kaufmanhall.com/insights-reports/national-hospital-flash-report,,,,research,4,free,T03,monthly,auto,Monthly hospital margin index
+Chartis Center for Rural Health,https://www.chartis.com/insights,,,,research,3,free,T08;T03,monthly,auto,Rural hospital vulnerability research
+Strata Decision Technology Insights,https://www.stratadecision.com/insights/,,,,vendor,3,free,T03,monthly,auto,Financial benchmarks from client data
+Vizient Newsroom,https://newsroom.vizientinc.com,,,,vendor,3,free,T09;T03,weekly,auto,Supply and cost research
+Premier Newsroom,https://premierinc.com/newsroom,,,,vendor,3,free,T09;T03,weekly,auto,Supply chain and benchmarking
+Fitch Ratings Healthcare,https://www.fitchratings.com/us-public-finance/healthcare,,,,research,4,registration,T03,monthly,manual,Sector outlooks; press releases free with registration
+Moody's Healthcare Outlook,https://www.moodys.com,,,,research,4,paywall,T03,monthly,manual,Outlook press releases only; reports paywalled
+Deloitte Health Care Insights,https://www2.deloitte.com/us/en/insights/industry/health-care.html,,,,vendor,3,free,T08;T06,monthly,auto,Outlooks and surveys
+PwC Health Research Institute,https://www.pwc.com/us/en/industries/health-industries/library.html,,,,vendor,3,free,T03;T08,monthly,auto,Medical cost trend and outlook
+McKinsey Healthcare Insights,https://www.mckinsey.com/industries/healthcare/our-insights,,,,vendor,3,free,T08;T06,monthly,auto,Strategy articles
+Advisory Board (Daily Briefing),https://www.advisory.com/daily-briefing,,,,trade,3,registration,T08;T03,daily,manual,Mostly member content; link only
+Becker's Hospital Review,https://www.beckershospitalreview.com,https://www.beckershospitalreview.com/feed/;https://www.beckershospitalreview.com/rss,,,trade,3,free,T08;T03;T07,daily,auto,High-volume hospital news; summarize and link
+Becker's Hospital CFO Report,https://www.beckershospitalreview.com/finance.html,,,,trade,3,free,T03,daily,auto,Finance section
+Becker's Health IT,https://www.beckershospitalreview.com/healthcare-information-technology.html,,,,trade,3,free,T05;T06,daily,auto,Health IT section
+Becker's Payer Issues,https://www.beckerspayer.com,,,,trade,3,free,T10,daily,auto,Payer news
+Fierce Healthcare,https://www.fiercehealthcare.com,https://www.fiercehealthcare.com/rss/xml,,,trade,3,free,T08;T03;T10,daily,auto,Provider and payer news
+Fierce Healthcare IT,https://www.fiercehealthcare.com/health-tech,https://www.fiercehealthcare.com/rss/health-tech/xml,,,trade,3,free,T05;T06,daily,auto,Health tech news
+Healthcare Dive,https://www.healthcaredive.com,https://www.healthcaredive.com/feeds/news/,,,trade,3,free,T08;T03;T10;T07,daily,auto,Industry news
+Healthcare IT News,https://www.healthcareitnews.com,https://www.healthcareitnews.com/home/feed,,,trade,3,free,T05;T06,daily,auto,Health IT news
+Healthcare Finance News,https://www.healthcarefinancenews.com,https://www.healthcarefinancenews.com/home/feed,,,trade,3,free,T03;T10,daily,auto,Finance news
+HealthLeaders,https://www.healthleadersmedia.com,https://www.healthleadersmedia.com/rss.xml,,,trade,3,free,T13;T08;T07,daily,auto,Leadership-focused news
+Modern Healthcare,https://www.modernhealthcare.com,,,,trade,3,paywall,T08;T03,daily,manual,Paywalled; link only
+STAT News,https://www.statnews.com,https://www.statnews.com/feed/,,,trade,3,free,T06;T01,daily,auto,Partly paywalled (STAT+)
+MedCity News,https://medcitynews.com,https://medcitynews.com/feed/,,,trade,3,free,T06;T08,daily,auto,Innovation and startups
+The HIPAA Journal,https://www.hipaajournal.com,https://www.hipaajournal.com/feed/,,,trade,3,free,T02;T05,daily,auto,Breaches and HIPAA enforcement
+Health Tech Security (TechTarget),https://www.techtarget.com/healthtechsecurity/,,,,trade,3,free,T05,daily,auto,Healthcare cybersecurity news
+RevCycle Intelligence (TechTarget),https://www.techtarget.com/revcyclemanagement/,,,,trade,3,free,T03,daily,auto,Revenue cycle news
+Healthcare Purchasing News,https://www.hpnonline.com,,,,trade,3,free,T09,weekly,auto,Supply chain and sterile processing
+Health Exec,https://healthexec.com,,,,trade,3,free,T13;T08,daily,auto,Executive news
+Healthcare Brew,https://www.healthcare-brew.com,,,,trade,3,free,T08,daily,newsletter,Daily newsletter
+Axios Vitals,https://www.axios.com/newsletters/axios-vitals,,,,trade,3,free,T01;T08,daily,newsletter,Daily newsletter
+Hospitalogy,https://hospitalogy.com,,,,trade,2,free,T08;T03,weekly,newsletter,Strategy newsletter
+The Gist Healthcare,https://www.thegisthealthcare.com,,,,trade,3,free,T08,weekly,newsletter,Weekly executive brief
+Coalition for Health AI (CHAI),https://chai.org,,,,research,4,free,T06,monthly,auto,Responsible AI standards
+Stanford HAI Healthcare,https://hai.stanford.edu,,,,research,3,free,T06,monthly,auto,AI research and policy
+NSI Nursing Solutions Retention Report,https://www.nsinursingsolutions.com,,,,vendor,3,free,T07,monthly,auto,Annual turnover and staffing report
+Press Ganey Insights,https://www.pressganey.com/resources/,,,,vendor,3,registration,T12;T04,monthly,auto,Patient experience research
+NRC Health Insights,https://nrchealth.com/resources/,,,,vendor,3,free,T12,monthly,auto,Patient experience and brand
+Healthcare Success (marketing blog),https://healthcaresuccess.com/blog,https://healthcaresuccess.com/feed,,,vendor,2,free,T12,weekly,auto,Healthcare marketing tactics
+Google Ads Healthcare Policy,https://support.google.com/adspolicy/answer/176031,,,,vendor,3,free,T12,monthly,auto,Rules for healthcare advertising
+CMS Open Door Forums,https://www.cms.gov/outreach-and-education/outreach/opendoorforums,,,,gov,5,free,T01;T13,weekly,auto,Event schedule for CMS calls
+HHS Events and Webinars,https://www.hhs.gov/about/news/events/index.html,,,,gov,5,free,T13,weekly,auto,Federal webinars
+AHA Events,https://www.aha.org/education-events,,,,association,4,free,T13,weekly,auto,Leadership summit and webinars
+HFMA Events,https://www.hfma.org/events/,,,,association,4,free,T13;T03,weekly,auto,Finance conferences
+ACHE Congress and Events,https://www.ache.org/congress,,,,association,4,free,T13,monthly,auto,Executive congress
+HIMSS Global Conference,https://www.himssconference.com,,,,association,4,free,T13;T05,monthly,auto,Health IT conference
+AHA Podcasts,https://www.aha.org/advancing-health-podcast,,,,association,4,free,T13,weekly,auto,Advancing Health podcast
+Becker's Healthcare Podcast,https://www.beckershospitalreview.com/podcast.html,,,,trade,3,free,T13,weekly,auto,Executive interviews
+Chief Healthcare Executive,https://www.chiefhealthcareexecutive.com,https://www.chiefhealthcareexecutive.com/rss.xml,,,trade,3,free,T13;T08;T07,daily,auto,Executive news; site asks bots to prefer its RSS
+Healthcare Innovation,https://www.hcinnovationgroup.com,,,,trade,3,free,T05;T06;T13,daily,auto,Health IT and leadership news
+Medical Economics,https://www.medicaleconomics.com,https://www.medicaleconomics.com/rss.xml,,,trade,3,free,T03;T07,daily,auto,Practice business and workforce
+Physicians Practice,https://www.physicianspractice.com,https://www.physicianspractice.com/rss.xml,,,trade,3,free,T07;T12;T13,daily,auto,Practice management and patient marketing
+MM+M (Medical Marketing & Media),https://www.mmm-online.com,,,,trade,3,free,T12,daily,auto,Healthcare marketing news
+The Beryl Institute,https://theberylinstitute.org,,,,research,4,free,T12;T04,weekly,auto,Patient experience research
+HCAHPS Online,https://hcahpsonline.org,,,,gov,5,free,T04;T12,monthly,auto,Official HCAHPS survey updates (CMS contractor site)
+eHealthcare Strategy & Trends,https://www.strategichealthcare.com,,,,trade,3,free,T12,weekly,auto,Hospital digital marketing
+American Nurse Journal,https://www.myamericannurse.com,https://www.myamericannurse.com/feed/,,,association,4,free,T07,weekly,auto,ANA official journal
+American Nurses Association News,https://www.nursingworld.org/news/,,,,association,4,free,T07,weekly,auto,Nursing workforce policy
+AACN Nursing Education News,https://www.aacnnursing.org/news-data,,,,association,4,free,T07,weekly,auto,Nursing school enrolment and pipeline data
+National Nurses United,https://www.nationalnursesunited.org/press,,,,association,3,free,T07,weekly,auto,Nurse union perspective on staffing
+American Association for Physician Leadership,https://www.physicianleaders.org/articles,,,,association,4,free,T13;T07,weekly,auto,Physician leadership articles
+NEJM Catalyst,https://catalyst.nejm.org,,,,research,4,registration,T13;T04,weekly,auto,Care delivery innovation; some articles free
+Gallup Workplace,https://www.gallup.com/workplace/,,,,research,4,free,T07;T13,weekly,auto,Engagement and burnout research
+SHRM News,https://www.shrm.org/topics-tools/news,,,,association,4,free,T07,weekly,auto,HR and labour law news

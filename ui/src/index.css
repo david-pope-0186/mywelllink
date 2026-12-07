@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+/* Design tokens (PLAN 7.2). Brand colours are overwritten at start-up from
+   config/brand.json via /api/meta, so a rebrand needs no code change. */
+:root {
+  --ink: #1f2350;          /* main text: deep navy */
+  --ink-soft: #4a4f73;     /* secondary text */
+  --ink-faint: #5d6183;    /* captions: 4.97:1 or better on every light background */
+  --surface: #ffffff;
+  --page: #fbfaff;
+  --panel: #f4f2fa;        /* soft lavender panels */
+  --line: #e3e0ee;
+  --accent: #8e2a8b;       /* brand purple: primary buttons, active tab */
+  --accent-ink: #ffffff;
+  --accent-soft: #f3e6f3;
+  --onboarding: #ddf2ee;   /* teal banner */
+  --onboarding-ink: #0f5547;
+  --high: #f9d9d6;
+  --high-ink: #8a1c12;
+  --medium: #fbebc4;
+  --medium-ink: #6b4a00;
+  --low: #e3eef9;
+  --low-ink: #1d4b7a;
+  --good: #2e7d5b;
+  --focus: #1a73e8;
+  --brand-1: #3f2a7e;      /* WellLink indigo (from the logo) */
+  --brand-2: #902090;      /* WellLink magenta (from the logo) */
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --ink: #ecebf7;
+  --ink-soft: #c4c2db;
+  --ink-faint: #a3a1bd;
+  --surface: #1b1d2e;
+  --page: #13141f;
+  --panel: #24263a;
+  --line: #34374f;
+  --accent: #d78bd4;
+  --accent-ink: #1b0d1a;
+  --accent-soft: #3a2439;
+  --onboarding: #173a33;
+  --onboarding-ink: #b9eadf;
+  --high: #4a1f1c;
+  --high-ink: #ffc9c2;
+  --medium: #4a3a12;
+  --medium-ink: #ffe3a1;
+  --low: #1b3047;
+  --low-ink: #c2dcf6;
+  --good: #6fd1a4;
+  --focus: #8ab4f8;
+  --brand-1: #c9bdf6;
+  --brand-2: #ec9be7;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-surface: var(--surface);
+  --color-page: var(--page);
+  --color-panel: var(--panel);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-onboarding: var(--onboarding);
+  --color-onboarding-ink: var(--onboarding-ink);
+  --color-high: var(--high);
+  --color-high-ink: var(--high-ink);
+  --color-medium: var(--medium);
+  --color-medium-ink: var(--medium-ink);
+  --color-low: var(--low);
+  --color-low-ink: var(--low-ink);
+  --color-good: var(--good);
+  --color-brand-1: var(--brand-1);
+  --color-brand-2: var(--brand-2);
+  --font-sans: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  font-size: 16px; /* 16px minimum body text (PLAN 7.1) */
+}
+body {
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0.5rem;
+  z-index: 100;
+  background: var(--surface);
+  color: var(--ink);
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: 2px solid var(--accent);
+}
+.skip-link:focus {
+  left: 0.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

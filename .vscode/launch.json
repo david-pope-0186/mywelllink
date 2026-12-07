@@ -1,0 +1,170 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Build Excel workbooks",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "scripts.build_workbooks",
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Rebuild workbooks (overwrite, with backup)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "scripts.build_workbooks",
+      "args": ["--force"],
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Migrate workbooks (dry run)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "scripts.migrate_workbooks",
+      "args": ["--dry-run"],
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Migrate workbooks",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "scripts.migrate_workbooks",
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Check sources (Phase 0)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "scripts.discover_sources",
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Collect new items (all sources)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "scripts.collect",
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Process items into the library",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "scripts.process",
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Upgrade rule-enriched items with Claude",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "scripts.process",
+      "args": ["--re-enrich"],
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Daily update (all steps)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "ingest.run_daily",
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Daily update (no Claude, no cost)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "ingest.run_daily",
+      "args": ["--rules-only"],
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run web API (http://127.0.0.1:8000/docs)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "scripts.serve",
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Web app dev server (http://localhost:5173, live reload)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npm run dev",
+      "cwd": "${workspaceFolder}/ui"
+    },
+    {
+      "name": "List user accounts",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "scripts.manage_users",
+      "args": ["list"],
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Check setup",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "scripts.check_setup",
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Build the demo copy (10 persona members)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "scripts.seed_demo",
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run the demo (http://127.0.0.1:8000)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "scripts.serve",
+      "args": ["--root", "demo"],
+      "cwd": "${workspaceFolder}",
+      "env": {"PYTHONPATH": "${workspaceFolder}/backend;${workspaceFolder}"},
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Browser tests (accessibility, phone, personas)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-m", "e2e"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run tests",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

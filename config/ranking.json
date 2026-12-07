@@ -1,0 +1,19 @@
+{
+  "weights": {
+    "recency": 0.30,
+    "relevance": 0.25,
+    "impact": 0.20,
+    "authority": 0.10,
+    "peer_popularity": 0.10,
+    "deadline_urgency": 0.05
+  },
+  "recency_half_life_days": {"default": 5, "policy": 14},
+  "impact_values": {"High": 1.0, "Medium": 0.6, "Low": 0.2},
+  "deadline_window_days": 30,
+  "interest_lookback_days": 60,
+  "peer_lookback_days": 14,
+  "first_visit_window_days": 14,
+  "new_badge_days": 7,
+  "penalties": {"already_read": 0.5, "thumbs_down_topic": 0.3, "same_story_cluster": 0.4},
+  "briefing_headline_count": 5
+}

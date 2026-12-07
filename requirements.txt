@@ -1,0 +1,13 @@
+pydantic>=2.11
+openpyxl>=3.1
+python-dotenv>=1.0
+httpx>=0.27
+feedparser>=6.0.11
+truststore>=0.9
+anthropic>=2.14
+fastapi>=0.115
+uvicorn>=0.32
+python-docx>=1.1
+tzdata>=2024.1        # time zones on Windows (members' local day for digests)
+pytest>=8
+playwright>=1.48      # browser tests (pytest -m e2e); uses the installed Edge or Chrome

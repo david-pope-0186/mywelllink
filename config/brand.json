@@ -1,0 +1,24 @@
+{
+  "product_name": "MyWellLink",
+  "tagline": "What changed in healthcare, and what to do about it",
+  "logo_path": "ui/public/welllink-logo.png",
+  "colors": {
+    "text": "#1F2350",
+    "accent": "#8E2A8B",
+    "accent_text": "#FFFFFF",
+    "panel": "#F4F2FA",
+    "onboarding": "#DDF2EE",
+    "impact_high": "#F9D9D6",
+    "impact_medium": "#FBEBC4",
+    "impact_low": "#E3EEF9",
+    "status_final": "#2E7D5B"
+  },
+  "font_family": "Inter, 'Segoe UI', system-ui, sans-serif",
+  "footer_links": [
+    {"label": "Privacy notice", "href": "/privacy"},
+    {"label": "Terms of use", "href": "/terms"},
+    {"label": "Accessibility statement", "href": "/accessibility"},
+    {"label": "HIPAA notice", "href": "/hipaa"}
+  ],
+  "support_email": "help@example.com"
+}
